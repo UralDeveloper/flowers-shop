@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Цветочная мастерская — авторские букеты, Челябинск</title>
+<meta name="description" content="Авторские букеты с доставкой по Челябинску. Ежедневно с 8:00 до 20:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- WP: Header (шаблон части темы). Topbar = группа-блок, меню = Navigation, корзина = Mini-Cart (WooCommerce) -->
+<div class="topbar">
+  <span>Звоните: <a href="tel:+79227001659">+7 (922) 700-16-59</a></span>
+  <span class="topbar-mid">Бесплатная доставка от 5 000 ₽ · скидка 5% на первый заказ</span>
+  <a href="https://vk.ru/linnik_flowers" target="_blank" rel="noopener">ВКонтакте</a>
+</div>
+<header class="header" id="header">
+  <a class="logo" href="#top"><i class="logo-mark"></i>Мастерская <em>цветов</em></a>
+  <nav class="menu" id="menu">
+    <a href="#top">Главная</a><a href="#occasions">Поводы</a><a href="#bestsellers">Каталог</a>
+    <a href="#about">О нас</a><a href="#blog">Блог</a><a href="#contacts">Контакты</a>
+  </nav>
+  <div class="tools">
+    <button class="icon-btn" aria-label="Поиск" data-ico="search"></button>
+    <button class="icon-btn" aria-label="Избранное" data-ico="heart"></button>
+    <button class="icon-btn cart-btn" id="cartBtn" aria-label="Корзина"><span data-ico="bag"></span><b id="cartCount">0</b></button>
+    <button class="icon-btn burger" id="burger" aria-label="Меню"><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- WP: Cover / Columns -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <span class="pill">Авторские букеты · Челябинск</span>
+      <h1>Букеты, которые <em>запоминают</em></h1>
+      <p>Подберём цветы, соберём композицию по вашей идее и привезём точно в срок. Ежедневно с 8:00 до 20:00.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#bestsellers">Выбрать букет →</a>
+        <a class="btn-link" href="#custom">Собрать на заказ</a>
+      </div>
+      <div class="rating"><div class="avatars"><i></i><i></i><i></i></div><div><b>4,9 ★</b><small>оценка клиентов</small></div></div>
+    </div>
+    <div class="hero-art">
+      <div class="arch"><img src="img/hero.jpg" alt="Композиция из курчавой ивы и зелени"></div>
+      <div class="float f1"><span data-ico="shield"></span>Безопасная оплата</div>
+      <div class="float f2"><span data-ico="leaf"></span>Свежие цветы<small>каждый день</small></div>
+      <div class="spin" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><path id="c" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><text><textPath href="#c">доставка · 60 минут · доставка · 60 минут · </textPath></text></svg><span data-ico="bag"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WP: Product Categories (WooCommerce) -->
+<section class="sec" id="occasions">
+  <div class="wrap">
+    <div class="head center reveal"><p class="eyebrow">Поводы</p><h2>Выберите повод</h2></div>
+    <div class="occ reveal" id="occ"></div>
+  </div>
+</section>
+
+<!-- WP: Columns с двумя Cover-блоками -->
+<section class="sec tight">
+  <div class="wrap promo2">
+    <article class="promo light reveal"><div><span class="pill sm">Скидка 20%</span><h3>Свежие <em>букеты</em></h3><p>Лёгкие композиции на каждый день.</p><a class="btn sm" href="#bestsellers">В каталог →</a></div><div class="promo-art" data-art="2"></div></article>
+    <article class="promo dark reveal"><div><span class="pill sm gold">Коллекция</span><h3>Тёмная <em>зелень</em></h3><p>Авторские композиции без лишнего.</p><a class="btn sm gold" href="#bestsellers">Смотреть →</a></div><div class="promo-art" data-art="1"></div></article>
+  </div>
+</section>
+
+<!-- WP: Group (Media & Text) + Counter-блоки -->
+<section class="sec" id="about">
+  <div class="wrap about">
+    <div class="about-pic reveal"><img src="img/hero.jpg" alt="Мастерская"><span class="play" data-ico="play"></span></div>
+    <div class="reveal">
+      <p class="eyebrow">О мастерской</p>
+      <h2>Привозим красоту природы <em>к вашей двери</em></h2>
+      <p class="muted">Подобрать цветы — только начало. Мы думаем о форме, фактуре и цвете, чтобы букет выглядел цельно, а подарок пришёл вовремя.</p>
+      <div class="stats">
+        <div><b data-n="200">0</b><small>видов растений</small></div>
+        <div><b data-n="5000">0</b><small>собранных букетов</small></div>
+        <div><b data-n="99" data-s="%">0</b><small>довольных клиентов</small></div>
+      </div>
+      <div class="sign">Игорь Линник</div>
+    </div>
+  </div>
+</section>
+
+<!-- WP: Products (WooCommerce, «Хиты продаж») -->
+<section class="sec soft" id="bestsellers">
+  <div class="wrap">
+    <div class="head split reveal"><div><p class="eyebrow">Каталог</p><h2>Хиты продаж</h2></div>
+      <div class="arrows"><button data-rail="rail1" data-d="-1" aria-label="Назад">←</button><button data-rail="rail1" data-d="1" aria-label="Вперёд">→</button></div></div>
+    <ul class="rail products" id="rail1"></ul>
+  </div>
+</section>
+
+<div class="marquee"><div id="mq1"></div></div>
+
+<!-- WP: Products + Cover -->
+<section class="sec" id="new">
+  <div class="wrap">
+    <div class="head split reveal"><div><p class="eyebrow">Новинки</p><h2>Новые поступления</h2></div>
+      <div class="arrows"><button data-rail="rail2" data-d="-1" aria-label="Назад">←</button><button data-rail="rail2" data-d="1" aria-label="Вперёд">→</button></div></div>
+    <ul class="rail products wide" id="rail2"></ul>
+    <div class="banner reveal">
+      <div><p class="eyebrow gold">Каждую неделю</p><h3>Выгодные предложения на красивые цветы</h3><a class="btn gold" href="#deals">Смотреть →</a></div>
+      <div class="banner-art" data-art="6"></div>
+    </div>
+  </div>
+</section>
+
+<!-- WP: Cover + Countdown (плагин/HTML-блок) -->
+<section class="sec tight">
+  <div class="wrap sale reveal">
+    <div class="sale-in">
+      <p class="eyebrow gold">К 8 Марта</p>
+      <h2>Праздничная распродажа</h2>
+      <p>Скидка 15% на все букеты — предложение ограничено.</p>
+      <div class="count" id="count"><div><b>00</b><small>дней</small></div><div><b>00</b><small>часов</small></div><div><b>00</b><small>минут</small></div><div><b>00</b><small>секунд</small></div></div>
+      <a class="btn gold" href="#bestsellers">Заказать →</a>
+    </div>
+    <div class="sale-art" data-art="5"></div>
+  </div>
+</section>
+
+<div class="marquee alt"><div id="mq2"></div></div>
+
+<!-- WP: Products (on sale) -->
+<section class="sec" id="deals">
+  <div class="wrap">
+    <div class="head reveal"><p class="eyebrow">Лучшее</p><h2>Предложения дня</h2></div>
+    <ul class="products grid" id="deal"></ul>
+  </div>
+</section>
+
+<!-- WP: Testimonials (паттерн с Quote-блоками) -->
+<section class="sec soft">
+  <div class="wrap">
+    <div class="head center reveal"><p class="eyebrow">Отзывы</p><h2>Что говорят клиенты</h2></div>
+    <div class="reviews reveal" id="reviews"></div>
+  </div>
+</section>
+
+<!-- WP: Query Loop (записи блога) -->
+<section class="sec" id="blog">
+  <div class="wrap">
+    <div class="head split reveal"><div><p class="eyebrow">Журнал</p><h2>Новости и советы</h2></div><a class="btn-link" href="#">Все записи →</a></div>
+    <div class="posts" id="posts"></div>
+  </div>
+</section>
+
+<!-- WP: Gallery -->
+<section class="sec soft">
+  <div class="wrap">
+    <div class="head center reveal"><p class="eyebrow">Мы во ВКонтакте</p><h2>Подписывайтесь на нас</h2></div>
+    <div class="insta reveal" id="insta"></div>
+  </div>
+</section>
+
+<div class="marquee"><div id="mq3"></div></div>
+
+<!-- WP: Details (аккордеон) + форма -->
+<section class="sec" id="custom">
+  <div class="wrap faq">
+    <div class="reveal">
+      <p class="eyebrow">Вопросы</p><h2>Есть вопрос? <em>Ответим</em></h2>
+      <details open><summary>Какие цветы вы предлагаете?</summary><p>Розы, пионы, тюльпаны, гортензии, сезонные цветы и авторская зелень. Состав подбираем под повод и бюджет.</p></details>
+      <details><summary>Есть доставка в день заказа?</summary><p>Да. При заказе до 18:00 доставим в этот же день, срочная — от 60 минут.</p></details>
+      <details><summary>Куда доставляете?</summary><p>По Челябинску и ближайшим районам. Зоны и стоимость уточним при заказе.</p></details>
+      <details><summary>Какие способы оплаты?</summary><p>Картой онлайн, СБП и при получении.</p></details>
+      <details><summary>Можно ли собрать букет по своей идее?</summary><p>Конечно — опишите повод, бюджет и пожелания в форме рядом.</p></details>
+    </div>
+    <form class="card-form reveal" id="customForm">
+      <h3>Букет на заказ</h3>
+      <p>Расскажите, что нужно — мы перезвоним.</p>
+      <label>Повод<select name="o"><option>День рождения</option><option>Свадьба</option><option>Благодарность</option><option>Другое</option></select></label>
+      <label>Бюджет, ₽<input name="b" type="number" min="1000" step="500" placeholder="5000"></label>
+      <label>Пожелания<textarea name="w" rows="2" placeholder="Нежные тона, без роз…"></textarea></label>
+      <label>Телефон<input name="p" type="tel" placeholder="+7" required></label>
+      <button class="btn gold full" type="submit">Отправить заявку</button>
+      <p class="note" id="formNote"></p>
+    </form>
+  </div>
+</section>
+
+<section class="perks">
+  <div class="wrap">
+    <div><span data-ico="truck"></span><h4>Быстрая доставка</h4><p>От 60 минут по городу</p></div>
+    <div><span data-ico="card"></span><h4>Удобная оплата</h4><p>Карта, СБП, при получении</p></div>
+    <div><span data-ico="chat"></span><h4>На связи 8–20</h4><p>Ежедневно, без выходных</p></div>
+  </div>
+</section>
+
+<section class="news">
+  <div class="wrap">
+    <h2>Подпишитесь и получите <em>скидку 5%</em></h2>
+    <form class="subscribe" id="sub"><input type="email" placeholder="Ваш e-mail" required><button class="btn gold">Подписаться</button></form>
+  </div>
+</section>
+</main>
+
+<!-- WP: Footer (часть шаблона) -->
+<footer class="footer" id="contacts">
+  <div class="wrap fgrid">
+    <div><a class="logo" href="#top"><i class="logo-mark"></i>Мастерская <em>цветов</em></a>
+      <p>Челябинск, ул. Советская, 36а<br>Ежедневно 8:00–20:00</p></div>
+    <div><h5>Магазин</h5><a href="#bestsellers">Каталог</a><a href="#occasions">Поводы</a><a href="#deals">Акции</a></div>
+    <div><h5>Клиентам</h5><a href="#custom">Вопросы</a><a href="#custom">Доставка и оплата</a><a href="#custom">Букет на заказ</a></div>
+    <div><h5>Контакты</h5><a href="tel:+79227001659">+7 (922) 700-16-59</a><a href="https://vk.ru/linnik_flowers" target="_blank" rel="noopener">ВКонтакте</a></div>
+  </div>
+  <div class="wrap copy">Макет · цены, товары и отзывы условные</div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer-head"><h3>Корзина</h3><button id="closeCart" aria-label="Закрыть">×</button></div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot"><div class="total"><span>Итого</span><b id="cartTotal">0 ₽</b></div><button class="btn full" id="checkout">Оформить заказ</button></div>
+</aside>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
