@@ -250,3 +250,11 @@ body.open .overlay{opacity:1;pointer-events:auto}body.open .drawer{transform:non
   .head.split .arrows{display:none}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,.hero-text>*,.hero-art{opacity:1;transform:none}}
+
+/* фото вместо иллюстраций */
+.pic img,.promo-art img,.banner-art img,.sale-art img,.post .pimg img,.insta img,.item .th img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s}
+.product:hover .pic img,.post:hover .pimg img,.promo:hover .promo-art img{transform:scale(1.08)}
+.promo-art{overflow:hidden}.promo-art img{border-radius:0}
+.copy .cr{margin-top:14px;border:0;padding:0}.copy .cr summary{font-size:.75rem;opacity:.8}.copy .cr ul{margin-top:10px;display:grid;gap:4px;columns:2;font-size:.72rem}.copy .cr a{text-decoration:underline}
+@media(max-width:900px){.copy .cr ul{columns:1}}
+.price{white-space:nowrap}
