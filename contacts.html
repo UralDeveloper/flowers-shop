@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Контакты — Цветочная мастерская</title>
+<meta name="description" content="Цветочная мастерская в Челябинске: адрес, телефон, часы работы, форма обратной связи.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contacts">
+
+<!-- WP: Header (часть шаблона) -->
+<div id="site-header"></div>
+
+<main id="top">
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-current="page">Контакты</span></nav>
+    <h1>Контакты</h1><p class="lead">Мы на связи ежедневно с 8:00 до 20:00. Позвоните, напишите или приезжайте за букетом.</p>
+  </div>
+</section>
+<!-- WP: Columns (контакты + Contact Form плагина), Group «карта» -->
+<section class="sec">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <p class="eyebrow">Как нас найти</p>
+      <h2>Мастерская в <em>центре города</em></h2>
+      <ul class="cinfo">
+        <li><span data-ico="pin"></span><div><small>Адрес</small>Челябинск, ул. Советская, 36а</div></li>
+        <li><span data-ico="phone"></span><div><small>Телефон</small><a href="tel:+79227001659">+7 (922) 700-16-59</a></div></li>
+        <li><span data-ico="clock"></span><div><small>Часы работы</small>Ежедневно 8:00–20:00</div></li>
+        <li><span data-ico="chat"></span><div><small>ВКонтакте</small><a href="https://vk.ru/linnik_flowers" target="_blank" rel="noopener">vk.ru/linnik_flowers</a></div></li>
+      </ul>
+      <div class="map" role="img" aria-label="Схема расположения: ул. Советская, 36а"><div><span data-ico="pin"></span><b>Цветочная мастерская</b><small>ул. Советская, 36а, Челябинск</small><br><a href="https://yandex.ru/maps/?text=%D0%A7%D0%B5%D0%BB%D1%8F%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F%2C%2036%D0%B0" target="_blank" rel="noopener">Открыть на карте</a></div></div>
+    </div>
+    <form class="auth reveal" id="contactForm" style="max-width:none;margin:0" novalidate>
+      <h2>Напишите нам</h2><p class="sub">Ответим в течение часа в рабочее время.</p>
+      <div class="form">
+        <div class="row2"><label>Имя<input name="name" required autocomplete="name" placeholder="Анна"></label><label>Телефон<input name="phone" type="tel" required autocomplete="tel" placeholder="+7"></label></div>
+        <label>Тема<select name="topic"><option>Вопрос по заказу</option><option>Букет на заказ</option><option>Свадьба и мероприятия</option><option>Другое</option></select></label>
+        <label>Сообщение<textarea name="msg" required rows="4" placeholder="Расскажите, чем мы можем помочь"></textarea></label>
+        <label class="check"><input type="checkbox" required> Согласен с обработкой персональных данных</label>
+        <button class="btn gold full" type="submit">Отправить</button>
+        <p class="note" id="cNote" role="status"></p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- WP: Footer (часть шаблона), Mini-Cart, поиск, быстрый просмотр -->
+<div id="site-footer"></div>
+<script src="data.js"></script>
+<script src="shared.js"></script>
+<script src="contacts.js"></script>
+</body>
+</html>

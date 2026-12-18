@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Корзина — Цветочная мастерская</title>
+<meta name="description" content="Ваш заказ: состав, промокод и стоимость доставки.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cart">
+
+<!-- WP: Header (часть шаблона) -->
+<div id="site-header"></div>
+
+<main id="top">
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-current="page">Корзина</span></nav>
+    <h1>Корзина</h1>
+  </div>
+</section>
+<!-- WP: Cart (WooCommerce): Cart Items, Cart Order Summary, Proceed to Checkout -->
+<section class="sec" style="padding-top:40px"><div class="wrap" id="cartRoot"></div></section>
+<section class="sec soft"><div class="wrap"><div class="head split reveal"><div><p class="eyebrow">Дополните заказ</p><h2>С этим покупают</h2></div><a class="btn-link" href="catalog.html">Весь каталог →</a></div><ul class="products grid" id="upsell"></ul></div></section>
+</main>
+
+<!-- WP: Footer (часть шаблона), Mini-Cart, поиск, быстрый просмотр -->
+<div id="site-footer"></div>
+<script src="data.js"></script>
+<script src="shared.js"></script>
+<script src="cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+$('#aboutGal').innerHTML = ['peony-vase','wildflowers','bridal','tulips-mix','dahlia-peony','hydrangea'].map(n => `<a href="catalog.html"><img src="img/${n}.jpg" alt="Букет из каталога" loading="lazy"></a>`).join('');

@@ -9,27 +9,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-page="home">
 
-<!-- WP: Header (шаблон части темы). Topbar = группа-блок, меню = Navigation, корзина = Mini-Cart (WooCommerce) -->
-<div class="topbar">
-  <span>Звоните: <a href="tel:+79227001659">+7 (922) 700-16-59</a></span>
-  <span class="topbar-mid">Бесплатная доставка от 5 000 ₽ · скидка 5% на первый заказ</span>
-  <a href="https://vk.ru/linnik_flowers" target="_blank" rel="noopener">ВКонтакте</a>
-</div>
-<header class="header" id="header">
-  <a class="logo" href="#top"><i class="logo-mark"></i>Мастерская <em>цветов</em></a>
-  <nav class="menu" id="menu">
-    <a href="#top">Главная</a><a href="#occasions">Поводы</a><a href="#bestsellers">Каталог</a>
-    <a href="#about">О нас</a><a href="#blog">Блог</a><a href="#contacts">Контакты</a>
-  </nav>
-  <div class="tools">
-    <button class="icon-btn" aria-label="Поиск" data-ico="search"></button>
-    <button class="icon-btn" aria-label="Избранное" data-ico="heart"></button>
-    <button class="icon-btn cart-btn" id="cartBtn" aria-label="Корзина"><span data-ico="bag"></span><b id="cartCount">0</b></button>
-    <button class="icon-btn burger" id="burger" aria-label="Меню"><span></span></button>
-  </div>
-</header>
+<!-- WP: Header (шаблон части темы): Navigation, Mini-Cart, поиск продуктов (WooCommerce) -->
+<div id="site-header"></div>
 
 <main id="top">
 
@@ -41,7 +24,7 @@
       <h1>Букеты, которые <em>запоминают</em></h1>
       <p>Подберём цветы, соберём композицию по вашей идее и привезём точно в срок. Ежедневно с 8:00 до 20:00.</p>
       <div class="hero-cta">
-        <a class="btn" href="#bestsellers">Выбрать букет →</a>
+        <a class="btn" href="catalog.html">Выбрать букет →</a>
         <a class="btn-link" href="#custom">Собрать на заказ</a>
       </div>
       <div class="rating"><div class="avatars"><i></i><i></i><i></i></div><div><b>4,9 ★</b><small>оценка клиентов</small></div></div>
@@ -66,15 +49,15 @@
 <!-- WP: Columns с двумя Cover-блоками -->
 <section class="sec tight">
   <div class="wrap promo2">
-    <article class="promo light reveal"><div><span class="pill sm">Скидка 20%</span><h3>Свежие <em>букеты</em></h3><p>Лёгкие композиции на каждый день.</p><a class="btn sm" href="#bestsellers">В каталог →</a></div><div class="promo-art" data-art="2"></div></article>
-    <article class="promo dark reveal"><div><span class="pill sm gold">Коллекция</span><h3>Тёмная <em>зелень</em></h3><p>Авторские композиции без лишнего.</p><a class="btn sm gold" href="#bestsellers">Смотреть →</a></div><div class="promo-art" data-art="1"></div></article>
+    <article class="promo light reveal"><div><span class="pill sm">Скидка 20%</span><h3>Свежие <em>букеты</em></h3><p>Лёгкие композиции на каждый день.</p><a class="btn sm" href="catalog.html?sale=1">В каталог →</a></div><div class="promo-art" data-art="2"></div></article>
+    <article class="promo dark reveal"><div><span class="pill sm gold">Коллекция</span><h3>Тёмная <em>зелень</em></h3><p>Авторские композиции без лишнего.</p><a class="btn sm gold" href="catalog.html?cat=Авторские">Смотреть →</a></div><div class="promo-art" data-art="1"></div></article>
   </div>
 </section>
 
 <!-- WP: Group (Media & Text) + Counter-блоки -->
 <section class="sec" id="about">
   <div class="wrap about">
-    <div class="about-pic reveal"><img src="img/hero.jpg" alt="Мастерская"><span class="play" data-ico="play"></span></div>
+    <a class="about-pic reveal" href="about.html" aria-label="О мастерской"><img src="img/hero.jpg" alt="Мастерская" loading="lazy"><span class="play" data-ico="play"></span></a>
     <div class="reveal">
       <p class="eyebrow">О мастерской</p>
       <h2>Привозим красоту природы <em>к вашей двери</em></h2>
@@ -85,6 +68,7 @@
         <div><b data-n="99" data-s="%">0</b><small>довольных клиентов</small></div>
       </div>
       <div class="sign">Игорь Линник</div>
+      <a class="btn-link more" href="about.html">Познакомиться с мастерской</a>
     </div>
   </div>
 </section>
@@ -107,7 +91,7 @@
       <div class="arrows"><button data-rail="rail2" data-d="-1" aria-label="Назад">←</button><button data-rail="rail2" data-d="1" aria-label="Вперёд">→</button></div></div>
     <ul class="rail products wide" id="rail2"></ul>
     <div class="banner reveal">
-      <div><p class="eyebrow gold">Каждую неделю</p><h3>Выгодные предложения на красивые цветы</h3><a class="btn gold" href="#deals">Смотреть →</a></div>
+      <div><p class="eyebrow gold">Каждую неделю</p><h3>Выгодные предложения на красивые цветы</h3><a class="btn gold" href="catalog.html?sale=1">Смотреть →</a></div>
       <div class="banner-art" data-art="6"></div>
     </div>
   </div>
@@ -121,7 +105,7 @@
       <h2>Праздничная распродажа</h2>
       <p>Скидка 15% на все букеты — предложение ограничено.</p>
       <div class="count" id="count"><div><b>00</b><small>дней</small></div><div><b>00</b><small>часов</small></div><div><b>00</b><small>минут</small></div><div><b>00</b><small>секунд</small></div></div>
-      <a class="btn gold" href="#bestsellers">Заказать →</a>
+      <a class="btn gold" href="catalog.html?sale=1">Заказать →</a>
     </div>
     <div class="sale-art" data-art="5"></div>
   </div>
@@ -148,7 +132,7 @@
 <!-- WP: Query Loop (записи блога) -->
 <section class="sec" id="blog">
   <div class="wrap">
-    <div class="head split reveal"><div><p class="eyebrow">Журнал</p><h2>Новости и советы</h2></div><a class="btn-link" href="#">Все записи →</a></div>
+    <div class="head split reveal"><div><p class="eyebrow">Журнал</p><h2>Новости и советы</h2></div><a class="btn-link" href="blog.html">Все записи →</a></div>
     <div class="posts" id="posts"></div>
   </div>
 </section>
@@ -173,6 +157,7 @@
       <details><summary>Куда доставляете?</summary><p>По Челябинску и ближайшим районам. Зоны и стоимость уточним при заказе.</p></details>
       <details><summary>Какие способы оплаты?</summary><p>Картой онлайн, СБП и при получении.</p></details>
       <details><summary>Можно ли собрать букет по своей идее?</summary><p>Конечно — опишите повод, бюджет и пожелания в форме рядом.</p></details>
+      <a class="btn-link" href="delivery.html#faq">Все вопросы и ответы</a>
     </div>
     <form class="card-form reveal" id="customForm">
       <h3>Букет на заказ</h3>
@@ -187,14 +172,6 @@
   </div>
 </section>
 
-<section class="perks">
-  <div class="wrap">
-    <div><span data-ico="truck"></span><h4>Быстрая доставка</h4><p>От 60 минут по городу</p></div>
-    <div><span data-ico="card"></span><h4>Удобная оплата</h4><p>Карта, СБП, при получении</p></div>
-    <div><span data-ico="chat"></span><h4>На связи 8–20</h4><p>Ежедневно, без выходных</p></div>
-  </div>
-</section>
-
 <section class="news">
   <div class="wrap">
     <h2>Подпишитесь и получите <em>скидку 5%</em></h2>
@@ -203,25 +180,10 @@
 </section>
 </main>
 
-<!-- WP: Footer (часть шаблона) -->
-<footer class="footer" id="contacts">
-  <div class="wrap fgrid">
-    <div><a class="logo" href="#top"><i class="logo-mark"></i>Мастерская <em>цветов</em></a>
-      <p>Челябинск, ул. Советская, 36а<br>Ежедневно 8:00–20:00</p></div>
-    <div><h5>Магазин</h5><a href="#bestsellers">Каталог</a><a href="#occasions">Поводы</a><a href="#deals">Акции</a></div>
-    <div><h5>Клиентам</h5><a href="#custom">Вопросы</a><a href="#custom">Доставка и оплата</a><a href="#custom">Букет на заказ</a></div>
-    <div><h5>Контакты</h5><a href="tel:+79227001659">+7 (922) 700-16-59</a><a href="https://vk.ru/linnik_flowers" target="_blank" rel="noopener">ВКонтакте</a></div>
-  </div>
-  <div class="wrap copy">Макет · цены, товары и отзывы условные<details class="cr"><summary>Источники фото (Wikimedia Commons)</summary><ul id="credits"></ul></details></div>
-</footer>
-
-<div class="overlay" id="overlay"></div>
-<aside class="drawer" id="drawer">
-  <div class="drawer-head"><h3>Корзина</h3><button id="closeCart" aria-label="Закрыть">×</button></div>
-  <div class="drawer-body" id="cartItems"></div>
-  <div class="drawer-foot"><div class="total"><span>Итого</span><b id="cartTotal">0 ₽</b></div><button class="btn full" id="checkout">Оформить заказ</button></div>
-</aside>
-<div class="toast" id="toast"></div>
+<!-- WP: Footer (часть шаблона), Mini-Cart drawer, поиск, быстрый просмотр -->
+<div id="site-footer"></div>
+<script src="data.js"></script>
+<script src="shared.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

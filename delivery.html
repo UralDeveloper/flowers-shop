@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Доставка и оплата — Цветочная мастерская</title>
+<meta name="description" content="Зоны и стоимость доставки цветов по Челябинску, способы оплаты, возврат и уход за букетом.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="delivery">
+
+<!-- WP: Header (часть шаблона) -->
+<div id="site-header"></div>
+
+<main id="top">
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-current="page">Доставка и оплата</span></nav>
+    <h1>Доставка и оплата</h1><p class="lead">Привозим по Челябинску и ближайшим районам ежедневно с 8:00 до 20:00.</p>
+  </div>
+</section>
+<!-- WP: WooCommerce Shipping zones + Group с таблицей, Details (аккордеон) -->
+<section class="sec">
+  <div class="wrap">
+    <div class="head reveal"><p class="eyebrow">Зоны и тарифы</p><h2>Стоимость доставки</h2></div>
+    <div class="table-wrap reveal"><table>
+      <thead><tr><th scope="col">Зона</th><th scope="col">Стоимость</th><th scope="col">Срок</th></tr></thead>
+      <tbody>
+        <tr><td>Центр Челябинска</td><td>350 ₽, от 5 000 ₽ — бесплатно</td><td>от 60 минут</td></tr>
+        <tr><td>Остальные районы города</td><td>450 ₽, от 5 000 ₽ — бесплатно</td><td>от 90 минут</td></tr>
+        <tr><td>Пригород (до 20 км)</td><td>от 800 ₽</td><td>в день заказа, по согласованию</td></tr>
+        <tr><td>Самовывоз, ул. Советская, 36а</td><td>бесплатно</td><td>через 40 минут после заказа</td></tr>
+      </tbody></table></div>
+    <p class="muted reveal" style="margin-top:14px;font-size:.9rem">Заказ до 18:00 доставляем в этот же день. Точное время выбирайте в интервале по два часа при оформлении.</p>
+  </div>
+</section>
+<section class="sec soft">
+  <div class="wrap">
+    <div class="head center reveal"><p class="eyebrow">Оплата</p><h2>Как можно оплатить</h2></div>
+    <div class="cards3 reveal">
+      <article class="tile"><span data-ico="card"></span><h3>Картой онлайн</h3><p>Visa, Mastercard и МИР. Оплата проходит на защищённой странице платёжной системы, данные карты мы не видим.</p></article>
+      <article class="tile"><span data-ico="phone"></span><h3>СБП</h3><p>Оплатите по QR-коду или ссылке из СМС через приложение своего банка, без комиссии.</p></article>
+      <article class="tile"><span data-ico="truck"></span><h3>При получении</h3><p>Наличными или картой курьеру. Для первых заказов может потребоваться предоплата за доставку.</p></article>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap cards3">
+    <article class="tile reveal"><span data-ico="gift"></span><h3>Замена и возврат</h3><ul><li>Если букет не соответствует фото или состав заметно отличается, заменим его бесплатно.</li><li>Обращайтесь в день получения: пришлите фото на телефон или во ВКонтакте.</li><li>Если замена невозможна, вернём деньги на карту в течение трёх дней.</li></ul></article>
+    <article class="tile reveal"><span data-ico="leaf"></span><h3>Уход за цветами</h3><ul><li>Подрежьте стебли под углом и поставьте в чистую воду.</li><li>Меняйте воду каждые два дня.</li><li>Держите букет подальше от батарей и сквозняков.</li></ul><p style="margin-top:10px"><a class="btn-link" href="post.html?id=2">Подробная инструкция →</a></p></article>
+    <article class="tile reveal"><span data-ico="clock"></span><h3>Если получателя нет дома</h3><ul><li>Курьер позвонит заказчику и получателю, если не выбран режим «сюрприз».</li><li>Ожидание на адресе — до 15 минут.</li><li>Можем оставить букет у соседей или консьержа по вашему согласию.</li></ul></article>
+  </div>
+</section>
+<section class="sec soft" id="faq">
+  <div class="wrap faq-one">
+    <div class="head center reveal"><p class="eyebrow">Вопросы</p><h2>Частые <em>вопросы</em></h2></div>
+    <div class="reveal">
+      <details open><summary>Можно ли заказать доставку на сегодня?</summary><p>Да. Если заказ оформлен до 18:00, привезём в этот же день. Срочная доставка по городу возможна от 60 минут.</p></details>
+      <details><summary>Пришлёте ли вы фото букета перед отправкой?</summary><p>Да, фото готового букета отправим по СМС или во ВКонтакте до того, как он уйдёт с курьером.</p></details>
+      <details><summary>Можно ли доставить анонимно?</summary><p>Конечно. Выберите режим «сюрприз» при оформлении: курьер не будет звонить получателю и не назовёт имя заказчика.</p></details>
+      <details><summary>Что, если нужных цветов нет в наличии?</summary><p>Заменим их на близкие по цвету и форме и предупредим заранее. Без вашего согласия состав не меняем.</p></details>
+      <details><summary>Как долго стоит букет?</summary><p>В среднем от пяти до десяти дней, в зависимости от цветов. Советы по уходу собраны <a href="post.html?id=2" style="text-decoration:underline">в нашем журнале</a>.</p></details>
+      <details><summary>Можно ли изменить заказ после оформления?</summary><p>Да, позвоните нам по номеру <a href="tel:+79227001659" style="text-decoration:underline">+7 (922) 700-16-59</a>, пока букет не передан курьеру.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- WP: Footer (часть шаблона), Mini-Cart, поиск, быстрый просмотр -->
+<div id="site-footer"></div>
+<script src="data.js"></script>
+<script src="shared.js"></script>
+</body>
+</html>
